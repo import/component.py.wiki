@@ -10,10 +10,17 @@ from component import example_content
 
 Which requires some magic to get it to import the right module (although I'm fairly confident that I know how to do this).
 
-Downsides of this approach is 
+Downsides of this approach are:
+* The library can't expose functions without namespacing them to prevent collisions.
+* Import has to be a module, can't just be a function
 
 ```python
 from component import require
 
 example_component = require("example-component")
 ```
+Upsides:
+* Allows library to expose functions without namespacing them
+* Allows requiring of a module or a function or simple a text string (by exporting that in the python file).
+Downsides:
+* strays slightly from a pythony approach
