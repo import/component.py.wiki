@@ -23,4 +23,15 @@ Upsides:
 * Allows library to expose functions without namespacing them
 * Allows requiring of a module or a function or simple a text string (by exporting that in the python file).
 Downsides:
-* strays slightly from a pythony approach
+* strays slightly from a pythony approach (feels like node)
+
+Using the second method exports could work like:
+
+```python
+from component import export
+
+@export
+def my_function(){
+
+}
+```
