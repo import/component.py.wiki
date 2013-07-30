@@ -1,10 +1,14 @@
 This is very much a work in progress.
 
-### File structure
+## Building using component-build
+
+To prevent component.py from adding any noticeable overhead it is neccesary to do similar building as is done with javascript components.
+
+## File structure
 
 Currently component is a single python file, it is possible that in the future it will become a full module but apart from making the name slightly misleading this won't make it backward-incompatible.
 
-### Consuming components in python
+## Consuming components in python
 
 ```python
 from component import require
@@ -22,3 +26,8 @@ def my_function(){
 
 }
 ```
+# Todo
+## Library
+[ ] Should cache modules using `sys.modules`.
+## Error handling
+[ ] Should warn if component has two dependencies with same name (although this can still work, they just won't be aliased).
