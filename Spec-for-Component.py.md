@@ -18,7 +18,9 @@ from component import require
 example_component = require("example-component")
 ```
 
-By default this would just include the module, however if your component is just a function you can decorate it with `@export` and just the function will be exported.
+### Exporting objects
+
+By default requiring a component would just return the module, however if your component is just a function you can decorate it with `@export` and just the function will be exported.
 
 ```python
 from component import export
@@ -28,6 +30,9 @@ def my_function(){
 
 }
 ```
+
+I plan to support the exporting of any python object.
+
 # Todo
   
 ## Library
