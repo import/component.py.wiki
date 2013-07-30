@@ -30,6 +30,9 @@ def my_function(){
   
 ## Library
  - Should cache modules using `sys.modules`.
+
+## Builder
+ - Should include builder version number, and required component.py version number in compiled config file so component.py can warn when if it's version isn't compatible with builder version.
   
 ## Error handling
  - Should warn if component has two dependencies with same name (although this can still work, they just won't be aliased).
