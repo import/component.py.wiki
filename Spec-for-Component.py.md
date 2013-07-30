@@ -1,5 +1,9 @@
 This is very much a work in progress.
 
+### File structure
+
+Currently component is a single python file, it is possible that in the future it will become a full module but apart from making the name slightly misleading this won't make it backward-incompatible.
+
 ### Consuming components in python
 
 Not sure how things are going to work out yet, probably going to be either:
