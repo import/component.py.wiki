@@ -28,6 +28,6 @@ def my_function(){
 ```
 # Todo
 ## Library
-[ ] Should cache modules using `sys.modules`.
+ - Should cache modules using `sys.modules`.
 ## Error handling
-[ ] Should warn if component has two dependencies with same name (although this can still work, they just won't be aliased).
+ - Should warn if component has two dependencies with same name (although this can still work, they just won't be aliased).
