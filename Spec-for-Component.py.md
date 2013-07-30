@@ -4,6 +4,8 @@ This is very much a work in progress.
 
 To prevent component.py from adding any noticeable overhead it is neccesary to do similar building as is done with javascript components.
 
+This involves creating a `component_config.py` file in the build directory which defines all the component contexts and aliases `component` to `username-component`.
+
 ## File structure
 
 Currently component is a single python file, it is possible that in the future it will become a full module but apart from making the name slightly misleading this won't make it backward-incompatible.
